@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart To-Do List</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1>📝 Smart To-Do List</h1>
+
+            <div class="header-controls">
+                <input type="text" id="searchInput" placeholder=" Search tasks...">
+
+                <button id="themeToggle">
+                    🌙
+                </button>
+            </div>
+        </header>
+
+        <!-- Add Task Card -->
+        <div class="task-card">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task..."
+            >
+
+            <div class="task-options">
+
+                <input
+                    type="date"
+                    id="dueDate"
+                >
+
+                <select id="priority">
+                  <option value=" " selected disabled>Priority</option>
+                    <option value="High">High</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Low">Low</option>
+                </select>
+
+                <button id="addTaskBtn">
+                    ➕ Add
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Filters -->
+        <div class="filters">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="active">
+                Active
+            </button>
+
+            <button class="filter-btn" data-filter="completed">
+                Completed
+            </button>
+
+        </div>
+
+        <!-- Progress -->
+        <div class="progress-box">
+
+            <div class="progress-info">
+                <span>Progress</span>
+                <span id="progressText">
+                    0%
+                </span>
+            </div>
+
+            <div class="progress-bar">
+
+                <div id="progressFill"></div>
+
+            </div>
+
+        </div>
+
+        <!-- Task List -->
+        <ul id="taskList">
+            <!-- Dynamic Tasks -->
+        </ul>
+
+        <!-- Empty Message -->
+        <div id="emptyState">
+             No tasks available. Add your first task!
+        </div>
+
+        <!-- Footer -->
+        <footer>
+
+            <span id="taskCounter">
+                0 Tasks
+            </span>
+
+            <div class="footer-buttons">
+
+                <button id="clearCompleted">
+                     Clear Completed
+                </button>
+
+                <button id="deleteAll">
+                     Delete All
+                </button>
+
+            </div>
+
+        </footer>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
